@@ -18,6 +18,7 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <img alt="Java" src="https://img.shields.io/badge/Java-30363d?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-30363d?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
 <img alt="C" src="https://img.shields.io/badge/C-30363d?style=for-the-badge&amp;logo=c&amp;logoColor=a8b9cc">
+<img alt="Swift" src="https://img.shields.io/badge/Swift-30363d?style=for-the-badge&amp;logo=swift&amp;logoColor=f05138">
 </p>
 
 **Frontend y móvil**
@@ -31,6 +32,8 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <img alt="CSS" src="https://img.shields.io/badge/CSS-30363d?style=for-the-badge&amp;logo=css&amp;logoColor=white">
 <img alt="Flutter" src="https://img.shields.io/badge/Flutter-30363d?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
 <img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-30363d?style=for-the-badge&amp;logo=androidstudio&amp;logoColor=3ddc84">
+<img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-30363d?style=for-the-badge&amp;logo=swift&amp;logoColor=f05138">
+<img alt="Xcode" src="https://img.shields.io/badge/Xcode-30363d?style=for-the-badge&amp;logo=xcode&amp;logoColor=147efb">
 <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-30363d?style=for-the-badge&amp;logo=streamlit&amp;logoColor=ff4b4b">
 </p>
 
@@ -60,6 +63,18 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <img alt="Heroku" src="https://img.shields.io/badge/Heroku-30363d?style=for-the-badge">
 <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-30363d?style=for-the-badge">
 <img alt="Figma" src="https://img.shields.io/badge/Figma-30363d?style=for-the-badge&amp;logo=figma&amp;logoColor=f24e1e">
+<img alt="Canva" src="https://img.shields.io/badge/Canva-30363d?style=for-the-badge">
+</p>
+
+**IA para desarrollo**
+
+<p>
+<img alt="Claude" src="https://img.shields.io/badge/Claude-30363d?style=for-the-badge&amp;logo=claude&amp;logoColor=d97757">
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-30363d?style=for-the-badge&amp;logo=claudecode&amp;logoColor=d97757">
+<img alt="Gemini" src="https://img.shields.io/badge/Gemini-30363d?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=8e75b2">
+<img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub_Copilot-30363d?style=for-the-badge&amp;logo=githubcopilot&amp;logoColor=white">
+<img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-30363d?style=for-the-badge">
+<img alt="OpenCode" src="https://img.shields.io/badge/OpenCode-30363d?style=for-the-badge&amp;logo=opencode&amp;logoColor=white">
 </p>
 
 ## Proyectos
