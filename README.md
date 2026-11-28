@@ -1,24 +1,38 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Yordi Jiménez, desarrollador frontend y full-stack" src="assets/banner-light.svg" width="100%">
+  <img alt="Yordi Jiménez, desarrollo de software" src="assets/banner-light.svg" width="100%">
 </picture>
 
-Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de Ingeniería de la UNAM, con egreso en 2027. Trabajo sobre todo en frontend y en varios proyectos he hecho full-stack. Busco prácticas profesionales y empleo.
+Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de Ingeniería de la UNAM, con egreso en 2027. Hago desarrollo de software en web, móvil y sistemas embebidos.
 
 ## Stack
 
-**Frontend**
+**Lenguajes**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,tailwind,threejs,flutter,kotlin&amp;theme=dark">
-  <img alt="React, TypeScript, Tailwind CSS, Three.js, Flutter, Kotlin" src="https://skillicons.dev/icons?i=react,ts,tailwind,threejs,flutter,kotlin&amp;theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,kotlin,dart,java,cpp,c&amp;theme=dark">
+  <img alt="Python, TypeScript, JavaScript, Kotlin, Dart, Java, C++, C" src="https://skillicons.dev/icons?i=py,ts,js,kotlin,dart,java,cpp,c&amp;theme=light">
+</picture>
+
+**Frontend y móvil**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css,flutter,androidstudio&amp;theme=dark">
+  <img alt="React, Vite, Tailwind CSS, Three.js, HTML, CSS, Flutter, Android Studio" src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css,flutter,androidstudio&amp;theme=light">
 </picture>
 
 **Backend y datos**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,docker,cpp&amp;theme=dark">
-  <img alt="Python, Django, FastAPI, PostgreSQL, Docker, C++" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,docker,cpp&amp;theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django,fastapi,postgres,docker,sklearn,opencv&amp;theme=dark">
+  <img alt="Django, FastAPI, PostgreSQL, Docker, scikit-learn, OpenCV" src="https://skillicons.dev/icons?i=django,fastapi,postgres,docker,sklearn,opencv&amp;theme=light">
+</picture>
+
+**Embebidos y herramientas**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino,cmake,linux,git,github,githubactions,heroku,vscode,figma&amp;theme=dark">
+  <img alt="Arduino, CMake, Linux, Git, GitHub, GitHub Actions, Heroku, VS Code, Figma" src="https://skillicons.dev/icons?i=arduino,cmake,linux,git,github,githubactions,heroku,vscode,figma&amp;theme=light">
 </picture>
 
 ## Proyectos
@@ -44,7 +58,7 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <details>
 <summary>English</summary>
 
-I'm Yordi Jiménez, a Computer Engineering student at the UNAM Faculty of Engineering (Mexico), graduating in 2027. I work mostly on the frontend, and I've gone full-stack on several projects. I'm looking for internships and jobs.
+I'm Yordi Jiménez, a Computer Engineering student at the UNAM Faculty of Engineering (Mexico), graduating in 2027. I do software development across web, mobile, and embedded systems.
 
 ## Projects
 

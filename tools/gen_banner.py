@@ -12,7 +12,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 OUT = Path(__file__).resolve().parent.parent / "assets"
-PHRASES = ["Desarrollo frontend", "Full-stack con React y Django", "Ingeniería en Computación · UNAM"]
+PHRASES = ["Desarrollo de software", "Ingeniería en Computación · UNAM"]
 TT, DT, HOLD, GAP, LEAD = 80, 40, 1500, 350, 400  # ms
 FS, PITCH, X0, BASE = 36, 21.6, 80, 215
 PAL = {
