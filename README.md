@@ -9,6 +9,7 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 
 **Lenguajes**
 
+<p>
 <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=for-the-badge&amp;logo=python&amp;logoColor=3776ab">
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-30363d?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178c6">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363d?style=for-the-badge&amp;logo=javascript&amp;logoColor=f7df1e">
@@ -17,9 +18,11 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <img alt="Java" src="https://img.shields.io/badge/Java-30363d?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-30363d?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
 <img alt="C" src="https://img.shields.io/badge/C-30363d?style=for-the-badge&amp;logo=c&amp;logoColor=a8b9cc">
+</p>
 
 **Frontend y móvil**
 
+<p>
 <img alt="React" src="https://img.shields.io/badge/React-30363d?style=for-the-badge&amp;logo=react&amp;logoColor=61dafb">
 <img alt="Vite" src="https://img.shields.io/badge/Vite-30363d?style=for-the-badge&amp;logo=vite&amp;logoColor=9135ff">
 <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-30363d?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=06b6d4">
@@ -29,9 +32,11 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <img alt="Flutter" src="https://img.shields.io/badge/Flutter-30363d?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
 <img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-30363d?style=for-the-badge&amp;logo=androidstudio&amp;logoColor=3ddc84">
 <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-30363d?style=for-the-badge&amp;logo=streamlit&amp;logoColor=ff4b4b">
+</p>
 
 **Backend y datos**
 
+<p>
 <img alt="Django" src="https://img.shields.io/badge/Django-30363d?style=for-the-badge&amp;logo=django&amp;logoColor=white">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-30363d?style=for-the-badge&amp;logo=fastapi&amp;logoColor=009688">
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363d?style=for-the-badge&amp;logo=postgresql&amp;logoColor=4169e1">
@@ -41,9 +46,11 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <img alt="LangChain" src="https://img.shields.io/badge/LangChain-30363d?style=for-the-badge&amp;logo=langchain&amp;logoColor=7fc8ff">
 <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-30363d?style=for-the-badge&amp;logo=jupyter&amp;logoColor=f37626">
 <img alt="pandas" src="https://img.shields.io/badge/pandas-30363d?style=for-the-badge&amp;logo=pandas&amp;logoColor=white">
+</p>
 
 **Embebidos y herramientas**
 
+<p>
 <img alt="Arduino" src="https://img.shields.io/badge/Arduino-30363d?style=for-the-badge&amp;logo=arduino&amp;logoColor=00878f">
 <img alt="CMake" src="https://img.shields.io/badge/CMake-30363d?style=for-the-badge&amp;logo=cmake&amp;logoColor=white">
 <img alt="Linux" src="https://img.shields.io/badge/Linux-30363d?style=for-the-badge&amp;logo=linux&amp;logoColor=fcc624">
@@ -53,6 +60,7 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 <img alt="Heroku" src="https://img.shields.io/badge/Heroku-30363d?style=for-the-badge">
 <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-30363d?style=for-the-badge">
 <img alt="Figma" src="https://img.shields.io/badge/Figma-30363d?style=for-the-badge&amp;logo=figma&amp;logoColor=f24e1e">
+</p>
 
 ## Proyectos
 
