@@ -9,31 +9,50 @@ Soy Yordi Jiménez, estudiante de Ingeniería en Computación en la Facultad de 
 
 **Lenguajes**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,kotlin,dart,java,cpp,c&amp;theme=dark">
-  <img alt="Python, TypeScript, JavaScript, Kotlin, Dart, Java, C++, C" src="https://skillicons.dev/icons?i=py,ts,js,kotlin,dart,java,cpp,c&amp;theme=light">
-</picture>
+<img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=for-the-badge&amp;logo=python&amp;logoColor=3776ab">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-30363d?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178c6">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363d?style=for-the-badge&amp;logo=javascript&amp;logoColor=f7df1e">
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-30363d?style=for-the-badge&amp;logo=kotlin&amp;logoColor=7f52ff">
+<img alt="Dart" src="https://img.shields.io/badge/Dart-30363d?style=for-the-badge&amp;logo=dart&amp;logoColor=0175c2">
+<img alt="Java" src="https://img.shields.io/badge/Java-30363d?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-30363d?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+<img alt="C" src="https://img.shields.io/badge/C-30363d?style=for-the-badge&amp;logo=c&amp;logoColor=a8b9cc">
 
 **Frontend y móvil**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css,flutter,androidstudio&amp;theme=dark">
-  <img alt="React, Vite, Tailwind CSS, Three.js, HTML, CSS, Flutter, Android Studio" src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css,flutter,androidstudio&amp;theme=light">
-</picture>
+<img alt="React" src="https://img.shields.io/badge/React-30363d?style=for-the-badge&amp;logo=react&amp;logoColor=61dafb">
+<img alt="Vite" src="https://img.shields.io/badge/Vite-30363d?style=for-the-badge&amp;logo=vite&amp;logoColor=9135ff">
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-30363d?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=06b6d4">
+<img alt="Three.js" src="https://img.shields.io/badge/Three.js-30363d?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white">
+<img alt="HTML" src="https://img.shields.io/badge/HTML-30363d?style=for-the-badge&amp;logo=html5&amp;logoColor=e34f26">
+<img alt="CSS" src="https://img.shields.io/badge/CSS-30363d?style=for-the-badge&amp;logo=css&amp;logoColor=white">
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-30363d?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
+<img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-30363d?style=for-the-badge&amp;logo=androidstudio&amp;logoColor=3ddc84">
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-30363d?style=for-the-badge&amp;logo=streamlit&amp;logoColor=ff4b4b">
 
 **Backend y datos**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django,fastapi,postgres,docker,sklearn,opencv&amp;theme=dark">
-  <img alt="Django, FastAPI, PostgreSQL, Docker, scikit-learn, OpenCV" src="https://skillicons.dev/icons?i=django,fastapi,postgres,docker,sklearn,opencv&amp;theme=light">
-</picture>
+<img alt="Django" src="https://img.shields.io/badge/Django-30363d?style=for-the-badge&amp;logo=django&amp;logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-30363d?style=for-the-badge&amp;logo=fastapi&amp;logoColor=009688">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363d?style=for-the-badge&amp;logo=postgresql&amp;logoColor=4169e1">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-30363d?style=for-the-badge&amp;logo=docker&amp;logoColor=6172ff">
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-30363d?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=f7931e">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-30363d?style=for-the-badge&amp;logo=opencv&amp;logoColor=white">
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-30363d?style=for-the-badge&amp;logo=langchain&amp;logoColor=7fc8ff">
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-30363d?style=for-the-badge&amp;logo=jupyter&amp;logoColor=f37626">
+<img alt="pandas" src="https://img.shields.io/badge/pandas-30363d?style=for-the-badge&amp;logo=pandas&amp;logoColor=white">
 
 **Embebidos y herramientas**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino,cmake,linux,git,github,githubactions,heroku,vscode,figma&amp;theme=dark">
-  <img alt="Arduino, CMake, Linux, Git, GitHub, GitHub Actions, Heroku, VS Code, Figma" src="https://skillicons.dev/icons?i=arduino,cmake,linux,git,github,githubactions,heroku,vscode,figma&amp;theme=light">
-</picture>
+<img alt="Arduino" src="https://img.shields.io/badge/Arduino-30363d?style=for-the-badge&amp;logo=arduino&amp;logoColor=00878f">
+<img alt="CMake" src="https://img.shields.io/badge/CMake-30363d?style=for-the-badge&amp;logo=cmake&amp;logoColor=white">
+<img alt="Linux" src="https://img.shields.io/badge/Linux-30363d?style=for-the-badge&amp;logo=linux&amp;logoColor=fcc624">
+<img alt="Git" src="https://img.shields.io/badge/Git-30363d?style=for-the-badge&amp;logo=git&amp;logoColor=f03c2e">
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-30363d?style=for-the-badge&amp;logo=github&amp;logoColor=white">
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-30363d?style=for-the-badge&amp;logo=githubactions&amp;logoColor=2088ff">
+<img alt="Heroku" src="https://img.shields.io/badge/Heroku-30363d?style=for-the-badge">
+<img alt="VS Code" src="https://img.shields.io/badge/VS_Code-30363d?style=for-the-badge">
+<img alt="Figma" src="https://img.shields.io/badge/Figma-30363d?style=for-the-badge&amp;logo=figma&amp;logoColor=f24e1e">
 
 ## Proyectos
 
